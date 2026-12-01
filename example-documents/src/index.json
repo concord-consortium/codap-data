@@ -48,6 +48,11 @@
     "name": "Map Data",
     "description": "Explore United States  Population Data, and see what you discover.  ",
     "location": "./documents/statesneducation.codap"
+  },
+  {
+    "name": "Who Accounts for the Follower Total?",
+    "description": "Compare follower shares under two cutoffs using twelve dated aggregate rows. Explore how different archive sizes change a headline.",
+    "location": "./documents/fame-follower-cutoffs.codap"
   }
 ]
 
