@@ -1,0 +1,280 @@
+{
+  "type": "CODAP",
+  "version": "3.2.0",
+  "build": "3093",
+  "key": "DOC_aucklandBoardings",
+  "revisionId": "aucklandBoardingReports",
+  "createdAt": 0,
+  "properties": {
+    "url": "https://at.govt.nz/about-us/reports-publications/how-many-people-are-taking-buses-trains-and-ferries"
+  },
+  "metadata": {},
+  "content": {
+    "rowOrder": [
+      "TROW2026121501"
+    ],
+    "rowMap": {
+      "TROW2026121501": {
+        "id": "TROW2026121501",
+        "type": "free",
+        "maxZIndex": 2,
+        "tiles": {
+          "TABL2026121501": {
+            "tileId": "TABL2026121501",
+            "x": 10,
+            "y": 10,
+            "width": 625,
+            "height": 430,
+            "zIndex": 1
+          },
+          "TEXT2026121501": {
+            "tileId": "TEXT2026121501",
+            "x": 10,
+            "y": 450,
+            "width": 625,
+            "height": 350,
+            "zIndex": 2
+          }
+        }
+      }
+    },
+    "tileMap": {
+      "TABL2026121501": {
+        "id": "TABL2026121501",
+        "name": "",
+        "content": {
+          "type": "CaseTable",
+          "columnWidths": {},
+          "rowHeights": {},
+          "horizontalScrollOffset": 0
+        }
+      },
+      "TEXT2026121501": {
+        "id": "TEXT2026121501",
+        "name": "Compare the reports",
+        "content": {
+          "type": "CodapText",
+          "value": "{\"object\": \"value\", \"document\": {\"children\": [{\"type\": \"paragraph\", \"children\": [{\"text\": \"One city, two boarding reports\"}]}, {\"type\": \"paragraph\", \"children\": [{\"text\": \"1. For October, compare Daily sum with Monthly report for each mode. Which mode has the largest difference?\"}]}, {\"type\": \"paragraph\", \"children\": [{\"text\": \"2. Add the three October values in each column. How far apart are the two totals?\"}]}, {\"type\": \"paragraph\", \"children\": [{\"text\": \"3. Explain why a boarding counts a time someone gets on, and why different report definitions may give different totals. Can these tables show what caused the gap?\"}]}, {\"type\": \"paragraph\", \"children\": [{\"type\": \"link\", \"href\": \"https://at.govt.nz/about-us/reports-publications/how-many-people-are-taking-buses-trains-and-ferries\", \"children\": [{\"text\": \"Auckland Transport reports and definitions\"}]}, {\"text\": \" · \"}, {\"type\": \"link\", \"href\": \"https://spreadsheettoapp.ai/case-studies/auckland-boarding-counts#reproduce-auckland\", \"children\": [{\"text\": \"Archived workbooks and conversion steps\"}]}, {\"text\": \" · \"}, {\"type\": \"link\", \"href\": \"https://creativecommons.org/licenses/by/4.0/\", \"children\": [{\"text\": \"Data licence (CC BY 4.0)\"}]}]}, {\"type\": \"paragraph\", \"children\": [{\"text\": \"Auckland Transport source workbooks, archived 11 December 2026. The embedded example uses the four complete overlapping months in that snapshot. It groups the daily rows by month and transposes three modes into separate cases. Use that dated copy if the live file is revised.\"}]}]}}"
+        }
+      }
+    },
+    "sharedModelMap": {
+      "SHAR2026121501": {
+        "provider": "TABL2026121501",
+        "tiles": [
+          "TABL2026121501"
+        ],
+        "sharedModel": {
+          "type": "SharedDataSet",
+          "id": "SHAR2026121501",
+          "providerId": "",
+          "dataSet": {
+            "id": "DATA2026121501",
+            "name": "Auckland Boardings",
+            "_title": "Auckland Boardings",
+            "collections": [
+              {
+                "id": "COLL2026121501",
+                "name": "Month and mode",
+                "attributes": [
+                  "ATTR2026121501",
+                  "ATTR2026121502",
+                  "ATTR2026121503",
+                  "ATTR2026121504",
+                  "ATTR2026121505"
+                ],
+                "_groupKeyCaseIds": [
+                  [
+                    "ITEM2026121501",
+                    "CASE2026121501"
+                  ],
+                  [
+                    "ITEM2026121502",
+                    "CASE2026121502"
+                  ],
+                  [
+                    "ITEM2026121503",
+                    "CASE2026121503"
+                  ],
+                  [
+                    "ITEM2026121504",
+                    "CASE2026121504"
+                  ],
+                  [
+                    "ITEM2026121505",
+                    "CASE2026121505"
+                  ],
+                  [
+                    "ITEM2026121506",
+                    "CASE2026121506"
+                  ],
+                  [
+                    "ITEM2026121507",
+                    "CASE2026121507"
+                  ],
+                  [
+                    "ITEM2026121508",
+                    "CASE2026121508"
+                  ],
+                  [
+                    "ITEM2026121509",
+                    "CASE2026121509"
+                  ],
+                  [
+                    "ITEM2026121510",
+                    "CASE2026121510"
+                  ],
+                  [
+                    "ITEM2026121511",
+                    "CASE2026121511"
+                  ],
+                  [
+                    "ITEM2026121512",
+                    "CASE2026121512"
+                  ]
+                ]
+              }
+            ],
+            "attributesMap": {
+              "ATTR2026121501": {
+                "id": "ATTR2026121501",
+                "name": "Month",
+                "clientKey": "",
+                "values": [
+                  "2026-07",
+                  "2026-07",
+                  "2026-07",
+                  "2026-08",
+                  "2026-08",
+                  "2026-08",
+                  "2026-09",
+                  "2026-09",
+                  "2026-09",
+                  "2026-10",
+                  "2026-10",
+                  "2026-10"
+                ]
+              },
+              "ATTR2026121502": {
+                "id": "ATTR2026121502",
+                "name": "Mode",
+                "clientKey": "",
+                "values": [
+                  "Bus",
+                  "Train",
+                  "Ferry",
+                  "Bus",
+                  "Train",
+                  "Ferry",
+                  "Bus",
+                  "Train",
+                  "Ferry",
+                  "Bus",
+                  "Train",
+                  "Ferry"
+                ]
+              },
+              "ATTR2026121503": {
+                "id": "ATTR2026121503",
+                "name": "Days in daily file",
+                "clientKey": "",
+                "values": [
+                  31,
+                  31,
+                  31,
+                  31,
+                  31,
+                  31,
+                  30,
+                  30,
+                  30,
+                  31,
+                  31,
+                  31
+                ]
+              },
+              "ATTR2026121504": {
+                "id": "ATTR2026121504",
+                "name": "Daily sum",
+                "clientKey": "",
+                "values": [
+                  6371732,
+                  1325885,
+                  248781,
+                  6882967,
+                  1496867,
+                  236784,
+                  6578826,
+                  1856147,
+                  226787,
+                  6680925,
+                  2061628,
+                  286520
+                ]
+              },
+              "ATTR2026121505": {
+                "id": "ATTR2026121505",
+                "name": "Monthly report",
+                "clientKey": "",
+                "values": [
+                  6386207,
+                  1370087,
+                  378142,
+                  6883716,
+                  1510167,
+                  353616,
+                  6584258,
+                  1895454,
+                  358436,
+                  6689628,
+                  2138416,
+                  456320
+                ]
+              }
+            },
+            "_itemIds": [
+              "ITEM2026121501",
+              "ITEM2026121502",
+              "ITEM2026121503",
+              "ITEM2026121504",
+              "ITEM2026121505",
+              "ITEM2026121506",
+              "ITEM2026121507",
+              "ITEM2026121508",
+              "ITEM2026121509",
+              "ITEM2026121510",
+              "ITEM2026121511",
+              "ITEM2026121512"
+            ],
+            "setAsideItemIds": [],
+            "snapSelection": []
+          }
+        }
+      },
+      "SHAR2026121502": {
+        "provider": "TABL2026121501",
+        "tiles": [
+          "TABL2026121501"
+        ],
+        "sharedModel": {
+          "type": "SharedCaseMetadata",
+          "id": "SHAR2026121502",
+          "data": "DATA2026121501",
+          "description": "Twelve month-and-mode cases from archived daily and monthly Auckland Transport reports.",
+          "source": "https://at.govt.nz/about-us/reports-publications/how-many-people-are-taking-buses-trains-and-ferries",
+          "importDate": "2026-12-15T00:00:00.000Z",
+          "collections": {},
+          "attributes": {
+            "ATTR2026121501": {},
+            "ATTR2026121502": {},
+            "ATTR2026121503": {},
+            "ATTR2026121504": {},
+            "ATTR2026121505": {}
+          },
+          "caseTableTileId": "TABL2026121501",
+          "lastShownTableOrCardTileId": "TABL2026121501"
+        }
+      }
+    }
+  }
+}
