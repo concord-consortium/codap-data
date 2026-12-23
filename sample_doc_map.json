@@ -578,6 +578,24 @@
       ]
     },
     {
+      "title": "Which 61 Keys?",
+      "description": "Slide a 61-key range along a piano. Which position fits the most of 80 scores? Find two pieces that each fit somewhere but never fit together.",
+      "path": "SampleDocs/Mathematics/Algebra/PianoWindow/PianoWindow.codap",
+      "lesson_plan": "https://playablenotes.com/blog/how-wide-does-piano-music-reach#which-61-keys-fit-the-most-pieces",
+      "visible": true,
+      "image_path": "./resources/images/PianoWindow.png",
+      "tag": [
+        "piano",
+        "music",
+        "inequalities",
+        "slider",
+        "algebra"
+      ],
+      "categories": [
+        "math"
+      ]
+    },
+    {
       "title": "Compound Interest",
       "description": "Case table shows a model of a savings account.",
       "path": "SampleDocs/Mathematics/Algebra/Compound/Compound.json",
