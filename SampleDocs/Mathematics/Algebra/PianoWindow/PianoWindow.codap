@@ -1,0 +1,413 @@
+{
+  "guid": 1,
+  "id": 1,
+  "name": "Which 61 keys?",
+  "appName": "DG",
+  "appVersion": "3.2.1",
+  "appBuildNum": "3144",
+  "lang": "en",
+  "idCount": 101,
+  "components": [
+    {
+      "guid": 11,
+      "id": 11,
+      "type": "DG.TextView",
+      "layout": {
+        "left": 8,
+        "top": 6,
+        "width": 510,
+        "height": 205,
+        "zIndex": 11,
+        "isVisible": true
+      },
+      "componentStorage": {
+        "name": "Which 61 keys?",
+        "title": "Which 61 keys?",
+        "userSetTitle": true,
+        "cannotClose": false,
+        "text": "A piano has 88 keys. Slide a strip of 61 keys along it. When FirstKey is 16, the strip covers keys 16 to 76. Each dot is one score.\n\n1. Both preludes at the top span 46 keys. Why does only Bach fit?\n2. Slide FirstKey or use the arrow keys. Where do both fit?\n3. Find the start that fits the most scores. Can any start cover all the scores with a span of 61 or less? Find two rows that prove your answer."
+      }
+    },
+    {
+      "guid": 12,
+      "id": 12,
+      "type": "DG.TableView",
+      "layout": {
+        "left": 8,
+        "top": 220,
+        "width": 510,
+        "height": 313,
+        "zIndex": 12,
+        "isVisible": true
+      },
+      "componentStorage": {
+        "name": "Piano scores",
+        "title": "Piano scores",
+        "userSetTitle": true,
+        "cannotClose": false,
+        "_links_": {
+          "context": {
+            "type": "DG.DataContextRecord",
+            "id": 2
+          }
+        },
+        "horizontalScrollOffset": 0,
+        "attributeWidths": [
+          {
+            "_links_": {
+              "attr": {
+                "type": "DG.Attribute",
+                "id": 4
+              }
+            },
+            "width": 224
+          },
+          {
+            "_links_": {
+              "attr": {
+                "type": "DG.Attribute",
+                "id": 5
+              }
+            },
+            "width": 47
+          },
+          {
+            "_links_": {
+              "attr": {
+                "type": "DG.Attribute",
+                "id": 6
+              }
+            },
+            "width": 48
+          },
+          {
+            "_links_": {
+              "attr": {
+                "type": "DG.Attribute",
+                "id": 7
+              }
+            },
+            "width": 50
+          },
+          {
+            "_links_": {
+              "attr": {
+                "type": "DG.Attribute",
+                "id": 8
+              }
+            },
+            "width": 68
+          }
+        ],
+        "rowHeights": [],
+        "isActive": false
+      }
+    },
+    {
+      "guid": 13,
+      "id": 13,
+      "type": "DG.SliderView",
+      "layout": {
+        "left": 528,
+        "top": 6,
+        "width": 380,
+        "height": 108,
+        "zIndex": 13,
+        "isVisible": true
+      },
+      "componentStorage": {
+        "name": "FirstKey",
+        "title": "FirstKey",
+        "userSetTitle": true,
+        "cannotClose": false,
+        "_links_": {
+          "model": {
+            "type": "DG.GlobalValue",
+            "id": 9
+          }
+        },
+        "lowerBound": 1,
+        "upperBound": 28,
+        "restrictToMultiplesOf": 1,
+        "animationDirection": 1,
+        "animationMode": 1,
+        "maxPerSecond": 2
+      }
+    },
+    {
+      "guid": 14,
+      "id": 14,
+      "type": "DG.GraphView",
+      "layout": {
+        "left": 528,
+        "top": 123,
+        "width": 380,
+        "height": 410,
+        "zIndex": 14,
+        "isVisible": true
+      },
+      "componentStorage": {
+        "name": "How many scores fit?",
+        "title": "How many scores fit?",
+        "userSetTitle": true,
+        "cannotClose": false,
+        "_links_": {
+          "context": {
+            "type": "DG.DataContextRecord",
+            "id": 2
+          },
+          "hiddenCases": [],
+          "xColl": {
+            "type": "DG.Collection",
+            "id": 3
+          },
+          "xAttr": {
+            "type": "DG.Attribute",
+            "id": 8
+          }
+        },
+        "displayOnlySelected": false,
+        "legendRole": 0,
+        "legendAttributeType": 0,
+        "pointColor": "#14766f",
+        "strokeColor": "#0b4945",
+        "pointSizeMultiplier": 1.25,
+        "transparency": 0.9,
+        "strokeTransparency": 0.8,
+        "isTransparent": false,
+        "plotBackgroundOpacity": 1,
+        "xRole": 3,
+        "xAttributeType": 2,
+        "yRole": 4,
+        "yAttributeType": 0,
+        "y2Role": 0,
+        "y2AttributeType": 0,
+        "xAxisClass": "DG.CellAxisModel",
+        "yAxisClass": "DG.AxisModel",
+        "y2AxisClass": "DG.AxisModel",
+        "plotModels": [
+          {
+            "plotClass": "DG.DotChartModel",
+            "plotModelStorage": {
+              "verticalAxisIsY2": false,
+              "adornments": {
+                "plottedCount": {
+                  "isVisible": true,
+                  "isShowingCount": true,
+                  "isShowingPercent": false,
+                  "percentKind": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "guid": 15,
+      "id": 15,
+      "type": "DG.TextView",
+      "layout": {
+        "left": 8,
+        "top": 541,
+        "width": 900,
+        "height": 96,
+        "zIndex": 15,
+        "isVisible": true
+      },
+      "componentStorage": {
+        "name": "About this sample",
+        "title": "About this sample",
+        "userSetTitle": true,
+        "cannotClose": false,
+        "text": "Count black and white keys. Low and High mark the extremes across both hands in a whole piece. Span counts both endpoints. These 80 editions are a selection, not a random sample.\nScore sources and teacher notes: https://playablenotes.com/blog/how-wide-does-piano-music-reach"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "guid": 2,
+      "id": 2,
+      "type": "DG.DataContext",
+      "document": 1,
+      "name": "Piano",
+      "title": "Piano",
+      "collections": [
+        {
+          "guid": 3,
+          "id": 3,
+          "name": "Scores",
+          "title": "Scores",
+          "type": "DG.Collection",
+          "attrs": [
+            {
+              "guid": 4,
+              "id": 4,
+              "name": "Piece",
+              "title": "Piece",
+              "type": "categorical",
+              "description": "Score and composer, one edition per row.",
+              "editable": true,
+              "hidden": false,
+              "blockDisplayOfEmptyCategories": true,
+              "precision": null,
+              "unit": null
+            },
+            {
+              "guid": 5,
+              "id": 5,
+              "name": "Low",
+              "title": "Low",
+              "type": "numeric",
+              "description": "Lowest key used anywhere in the score. The full piano runs from 1 (A0) to 88 (C8). Middle C is 40.",
+              "editable": true,
+              "hidden": false,
+              "blockDisplayOfEmptyCategories": true,
+              "precision": 0,
+              "unit": null
+            },
+            {
+              "guid": 6,
+              "id": 6,
+              "name": "High",
+              "title": "High",
+              "type": "numeric",
+              "description": "Highest key in either staff, including grace notes.",
+              "editable": true,
+              "hidden": false,
+              "blockDisplayOfEmptyCategories": true,
+              "precision": 0,
+              "unit": null
+            },
+            {
+              "guid": 7,
+              "id": 7,
+              "name": "Span",
+              "title": "Span",
+              "type": "numeric",
+              "description": "Number of keys from Low to High, including both ends.",
+              "editable": false,
+              "hidden": false,
+              "blockDisplayOfEmptyCategories": true,
+              "precision": 0,
+              "unit": null,
+              "formula": "High - Low + 1"
+            },
+            {
+              "guid": 8,
+              "id": 8,
+              "name": "Fit",
+              "title": "Fit",
+              "type": "categorical",
+              "description": "Does this keyboard cover both ends without moving any notes?",
+              "editable": false,
+              "hidden": false,
+              "blockDisplayOfEmptyCategories": true,
+              "precision": null,
+              "unit": null,
+              "formula": "if(Low < FirstKey, \"Outside\", if(High > FirstKey + 60, \"Outside\", \"Fits\"))"
+            }
+          ],
+          "cases": [
+            {"guid": 20, "id": 20, "values": {"Piece": "Prelude in C Major, BWV 846 (Bach)", "Low": 16, "High": 61, "Span": 46, "Fit": "Fits"}},
+            {"guid": 21, "id": 21, "values": {"Piece": "Prelude in E-flat Minor (Scriabin)", "Low": 11, "High": 56, "Span": 46, "Fit": "Outside"}},
+            {"guid": 43, "id": 43, "values": {"Piece": "Maple Leaf Rag (Joplin)", "Low": 12, "High": 72, "Span": 61, "Fit": "Outside"}},
+            {"guid": 22, "id": 22, "values": {"Piece": "Mazeppa (1839 version) (Liszt)", "Low": 4, "High": 81, "Span": 78, "Fit": "Outside"}},
+            {"guid": 23, "id": 23, "values": {"Piece": "Prelude in E Minor, Op. 28 No. 4 (Chopin)", "Low": 8, "High": 64, "Span": 57, "Fit": "Outside"}},
+            {"guid": 24, "id": 24, "values": {"Piece": "Fantaisie-Impromptu, Op. 66 (Chopin)", "Low": 11, "High": 80, "Span": 70, "Fit": "Outside"}},
+            {"guid": 25, "id": 25, "values": {"Piece": "Left-Hand Prelude and Nocturne (Scriabin)", "Low": 2, "High": 84, "Span": 83, "Fit": "Outside"}},
+            {"guid": 26, "id": 26, "values": {"Piece": "Ballade No. 1 in G Minor, Op. 23 (Chopin)", "Low": 6, "High": 81, "Span": 76, "Fit": "Outside"}},
+            {"guid": 27, "id": 27, "values": {"Piece": "Arabesques No. 1 and No. 2 (Debussy)", "Low": 8, "High": 73, "Span": 66, "Fit": "Outside"}},
+            {"guid": 28, "id": 28, "values": {"Piece": "Clair de Lune, L. 75 (Debussy)", "Low": 7, "High": 77, "Span": 71, "Fit": "Outside"}},
+            {"guid": 29, "id": 29, "values": {"Piece": "Gnomenreigen, S. 145 No. 2 (Liszt)", "Low": 10, "High": 82, "Span": 73, "Fit": "Outside"}},
+            {"guid": 30, "id": 30, "values": {"Piece": "Nocturne Op. 9 No. 2 (Chopin)", "Low": 12, "High": 79, "Span": 68, "Fit": "Outside"}},
+            {"guid": 31, "id": 31, "values": {"Piece": "The Seasons, January (At the Fireside)", "Low": 13, "High": 80, "Span": 68, "Fit": "Outside"}},
+            {"guid": 32, "id": 32, "values": {"Piece": "Hungarian Rhapsody No. 2 (Liszt)", "Low": 5, "High": 85, "Span": 81, "Fit": "Outside"}},
+            {"guid": 33, "id": 33, "values": {"Piece": "Gymnopédie No. 1 (Satie)", "Low": 13, "High": 61, "Span": 49, "Fit": "Outside"}},
+            {"guid": 34, "id": 34, "values": {"Piece": "Moonlight Sonata, Mvt. 1 (Beethoven)", "Low": 9, "High": 67, "Span": 59, "Fit": "Outside"}},
+            {"guid": 35, "id": 35, "values": {"Piece": "Pine Apple Rag (Joplin)", "Low": 14, "High": 69, "Span": 56, "Fit": "Outside"}},
+            {"guid": 36, "id": 36, "values": {"Piece": "The Seasons, February (Carnival)", "Low": 9, "High": 73, "Span": 65, "Fit": "Outside"}},
+            {"guid": 37, "id": 37, "values": {"Piece": "Bagatelle in D Major (Beethoven)", "Low": 18, "High": 78, "Span": 61, "Fit": "Outside"}},
+            {"guid": 38, "id": 38, "values": {"Piece": "First Promenade (Mussorgsky)", "Low": 9, "High": 64, "Span": 56, "Fit": "Outside"}},
+            {"guid": 39, "id": 39, "values": {"Piece": "Für Elise, WoO 59 (Beethoven)", "Low": 13, "High": 80, "Span": 68, "Fit": "Outside"}},
+            {"guid": 40, "id": 40, "values": {"Piece": "Gymnopédie No. 3 (Satie)", "Low": 11, "High": 61, "Span": 51, "Fit": "Outside"}},
+            {"guid": 41, "id": 41, "values": {"Piece": "Les Adieux Sonata, Mvt. 1 (Beethoven)", "Low": 9, "High": 76, "Span": 68, "Fit": "Outside"}},
+            {"guid": 42, "id": 42, "values": {"Piece": "Little Prelude in C Major, BWV 939 (Bach)", "Low": 16, "High": 64, "Span": 49, "Fit": "Fits"}},
+            {"guid": 44, "id": 44, "values": {"Piece": "Menuet II (Trio) in D major (Handel)", "Low": 13, "High": 63, "Span": 51, "Fit": "Outside"}},
+            {"guid": 45, "id": 45, "values": {"Piece": "Menuet II (Trio) in F minor (Handel)", "Low": 9, "High": 60, "Span": 52, "Fit": "Outside"}},
+            {"guid": 46, "id": 46, "values": {"Piece": "Minuet in D Major (Aylesford Pieces)", "Low": 13, "High": 61, "Span": 49, "Fit": "Outside"}},
+            {"guid": 47, "id": 47, "values": {"Piece": "Minuets I and II, K. 9 (Mozart)", "Low": 14, "High": 63, "Span": 50, "Fit": "Outside"}},
+            {"guid": 48, "id": 48, "values": {"Piece": "Pathétique Sonata, Mvt. 2 (Beethoven)", "Low": 9, "High": 69, "Span": 61, "Fit": "Outside"}},
+            {"guid": 49, "id": 49, "values": {"Piece": "Piano Sonata No. 1, K. 279 (Mozart)", "Low": 11, "High": 68, "Span": 58, "Fit": "Outside"}},
+            {"guid": 50, "id": 50, "values": {"Piece": "Piano Sonata No. 11, Theme (Mozart)", "Low": 20, "High": 61, "Span": 42, "Fit": "Fits"}},
+            {"guid": 51, "id": 51, "values": {"Piece": "Prelude Op. 28 No. 7, in G (Chopin)", "Low": 23, "High": 63, "Span": 41, "Fit": "Fits"}},
+            {"guid": 52, "id": 52, "values": {"Piece": "Rêverie (Debussy)", "Low": 6, "High": 73, "Span": 68, "Fit": "Outside"}},
+            {"guid": 53, "id": 53, "values": {"Piece": "Sarabande in F-sharp Minor (Pachelbel)", "Low": 22, "High": 60, "Span": 39, "Fit": "Fits"}},
+            {"guid": 54, "id": 54, "values": {"Piece": "Search Light Rag (Joplin)", "Low": 9, "High": 69, "Span": 61, "Fit": "Outside"}},
+            {"guid": 55, "id": 55, "values": {"Piece": "Sonata K. 30, “Cat’s Fugue” (Scarlatti)", "Low": 16, "High": 66, "Span": 51, "Fit": "Fits"}},
+            {"guid": 56, "id": 56, "values": {"Piece": "Sonata K. 63 (Scarlatti)", "Low": 18, "High": 63, "Span": 46, "Fit": "Fits"}},
+            {"guid": 57, "id": 57, "values": {"Piece": "Sonata facile, K. 545 (Mozart)", "Low": 16, "High": 69, "Span": 54, "Fit": "Fits"}},
+            {"guid": 58, "id": 58, "values": {"Piece": "Sonata in A Minor, Presto (Benda)", "Low": 13, "High": 68, "Span": 56, "Fit": "Outside"}},
+            {"guid": 59, "id": 59, "values": {"Piece": "Sonata in D Minor (Scarlatti)", "Low": 18, "High": 62, "Span": 45, "Fit": "Fits"}},
+            {"guid": 60, "id": 60, "values": {"Piece": "Sonatina Op. 20 No. 1, Andante (Kuhlau)", "Low": 21, "High": 62, "Span": 42, "Fit": "Fits"}},
+            {"guid": 61, "id": 61, "values": {"Piece": "Stoptime Rag (Joplin)", "Low": 16, "High": 83, "Span": 68, "Fit": "Outside"}},
+            {"guid": 62, "id": 62, "values": {"Piece": "The Entertainer (Joplin)", "Low": 9, "High": 69, "Span": 61, "Fit": "Outside"}},
+            {"guid": 63, "id": 63, "values": {"Piece": "The Seasons, December (Christmas)", "Low": 19, "High": 72, "Span": 54, "Fit": "Fits"}},
+            {"guid": 64, "id": 64, "values": {"Piece": "Turkish March, K. 331 (Mozart)", "Low": 18, "High": 68, "Span": 51, "Fit": "Fits"}},
+            {"guid": 65, "id": 65, "values": {"Piece": "Valse noble No. 9, D. 969 (Schubert)", "Low": 9, "High": 73, "Span": 65, "Fit": "Outside"}},
+            {"guid": 66, "id": 66, "values": {"Piece": "Valse sentimentale in A Major (Schubert)", "Low": 24, "High": 73, "Span": 50, "Fit": "Fits"}},
+            {"guid": 67, "id": 67, "values": {"Piece": "Waltz in A Minor, B. 150 (Chopin)", "Low": 13, "High": 80, "Span": 68, "Fit": "Outside"}},
+            {"guid": 68, "id": 68, "values": {"Piece": "The Seasons, March (Song of the Lark)", "Low": 18, "High": 66, "Span": 49, "Fit": "Fits"}},
+            {"guid": 69, "id": 69, "values": {"Piece": "Waltz, Op. 39 No. 8 (Tchaikovsky)", "Low": 24, "High": 60, "Span": 37, "Fit": "Fits"}},
+            {"guid": 70, "id": 70, "values": {"Piece": "Funeral March in A Minor, Op. 35 (Chopin)", "Low": 13, "High": 68, "Span": 56, "Fit": "Outside"}},
+            {"guid": 71, "id": 71, "values": {"Piece": "Prelude in C major, BWV 933 (Bach)", "Low": 16, "High": 64, "Span": 49, "Fit": "Fits"}},
+            {"guid": 72, "id": 72, "values": {"Piece": "The Happy Farmer (Schumann)", "Low": 26, "High": 57, "Span": 32, "Fit": "Fits"}},
+            {"guid": 73, "id": 73, "values": {"Piece": "Sonatina Op. 36 No. 1, Mvt. 1 (Clementi)", "Low": 16, "High": 66, "Span": 51, "Fit": "Fits"}},
+            {"guid": 74, "id": 74, "values": {"Piece": "Sonatina Op. 36 No. 1, Mvt. 3 (Clementi)", "Low": 23, "High": 66, "Span": 44, "Fit": "Fits"}},
+            {"guid": 75, "id": 75, "values": {"Piece": "Gigue in G Major, K. 574 (Mozart)", "Low": 11, "High": 66, "Span": 56, "Fit": "Outside"}},
+            {"guid": 76, "id": 76, "values": {"Piece": "Le petit nègre (Debussy)", "Low": 18, "High": 64, "Span": 47, "Fit": "Fits"}},
+            {"guid": 77, "id": 77, "values": {"Piece": "Gigue, French Suite No. 5 (Bach)", "Low": 18, "High": 64, "Span": 47, "Fit": "Fits"}},
+            {"guid": 78, "id": 78, "values": {"Piece": "Minuet Trio in G Minor, BWV 929 (Bach)", "Low": 23, "High": 62, "Span": 40, "Fit": "Fits"}},
+            {"guid": 79, "id": 79, "values": {"Piece": "Minuet in G Minor, BWV Anh. 115 (Petzold)", "Low": 23, "High": 62, "Span": 40, "Fit": "Fits"}},
+            {"guid": 80, "id": 80, "values": {"Piece": "Allegro in C Major, K. 1b (Mozart)", "Low": 16, "High": 64, "Span": 49, "Fit": "Fits"}},
+            {"guid": 81, "id": 81, "values": {"Piece": "Fugue in C Major, BWV 846 (Bach)", "Low": 20, "High": 64, "Span": 45, "Fit": "Fits"}},
+            {"guid": 82, "id": 82, "values": {"Piece": "Menuet (Trio) (Handel)", "Low": 16, "High": 57, "Span": 42, "Fit": "Fits"}},
+            {"guid": 83, "id": 83, "values": {"Piece": "Minuet in G Major (Bach/Petzold)", "Low": 23, "High": 63, "Span": 41, "Fit": "Fits"}},
+            {"guid": 84, "id": 84, "values": {"Piece": "Air in F Major, BWV Anh. 131", "Low": 16, "High": 59, "Span": 44, "Fit": "Fits"}},
+            {"guid": 85, "id": 85, "values": {"Piece": "Allegro in F Major, K. 1c (Mozart)", "Low": 21, "High": 64, "Span": 44, "Fit": "Fits"}},
+            {"guid": 86, "id": 86, "values": {"Piece": "English Suite No. 1, Bourrée II (Bach)", "Low": 16, "High": 54, "Span": 39, "Fit": "Fits"}},
+            {"guid": 87, "id": 87, "values": {"Piece": "Invention No. 10 in G Major (Bach)", "Low": 18, "High": 64, "Span": 47, "Fit": "Fits"}},
+            {"guid": 88, "id": 88, "values": {"Piece": "Invention No. 14 in B-flat Major (Bach)", "Low": 16, "High": 62, "Span": 47, "Fit": "Fits"}},
+            {"guid": 89, "id": 89, "values": {"Piece": "Invention No. 15 in B Minor (Bach)", "Low": 17, "High": 64, "Span": 48, "Fit": "Fits"}},
+            {"guid": 90, "id": 90, "values": {"Piece": "Invention No. 3 in D major (Bach)", "Low": 18, "High": 63, "Span": 46, "Fit": "Fits"}},
+            {"guid": 91, "id": 91, "values": {"Piece": "Invention No. 4 in D Minor (Bach)", "Low": 16, "High": 62, "Span": 47, "Fit": "Fits"}},
+            {"guid": 92, "id": 92, "values": {"Piece": "Invention in C minor BWV 773 (Bach)", "Low": 16, "High": 64, "Span": 49, "Fit": "Fits"}},
+            {"guid": 93, "id": 93, "values": {"Piece": "March in D Major (C. P. E. Bach)", "Low": 17, "High": 66, "Span": 50, "Fit": "Fits"}},
+            {"guid": 94, "id": 94, "values": {"Piece": "Minuet in F Major, BWV Anh. 113", "Low": 20, "High": 64, "Span": 45, "Fit": "Fits"}},
+            {"guid": 95, "id": 95, "values": {"Piece": "Minuet in G Major, BWV Anh. 116", "Low": 18, "High": 61, "Span": 44, "Fit": "Fits"}},
+            {"guid": 96, "id": 96, "values": {"Piece": "Musette in D Major, BWV Anh. 126", "Low": 18, "High": 61, "Span": 44, "Fit": "Fits"}},
+            {"guid": 97, "id": 97, "values": {"Piece": "Passepied (et Menuet) (Handel)", "Low": 22, "High": 61, "Span": 40, "Fit": "Fits"}},
+            {"guid": 98, "id": 98, "values": {"Piece": "Polonaise in G Minor, BWV Anh. 119", "Low": 23, "High": 59, "Span": 37, "Fit": "Fits"}},
+            {"guid": 99, "id": 99, "values": {"Piece": "Sonata in F Minor, L. 171 (Scarlatti)", "Low": 14, "High": 64, "Span": 51, "Fit": "Outside"}}
+          ],
+          "caseName": "score",
+          "areParentChildLinksConfigured": false
+        }
+      ],
+      "description": "80 selected piano scores from PlayableNotes. This is a convenience sample of editions. Range measures the keys used, not how far a hand must stretch.",
+      "metadata": {},
+      "preventReorg": false,
+      "setAsideItems": [],
+      "contextStorage": {}
+    }
+  ],
+  "globalValues": [
+    {
+      "guid": 9,
+      "name": "FirstKey",
+      "value": 16
+    }
+  ],
+  "metadata": {},
+  "type": "DG.Document"
+}
